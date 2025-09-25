@@ -64,6 +64,9 @@ public class OnboardingActivity extends AppCompatActivity {
     }
 
     private void goToLogin() {
+        // Mark onboarding as completed
+        SplashActivity.markOnboardingCompleted(this);
+        
         Intent intent = new Intent(this, LoginActivity.class);
         startActivity(intent);
         finish();
